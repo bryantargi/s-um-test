@@ -1,0 +1,262 @@
+/* estilo geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    /* CORREÇÃO: removido height: 100vh — impedia a página de crescer além da tela */
+    font-family: 'Poppins', sans-serif;
+}
+
+.interface {
+    max-width: 1920px; /* CORREÇÃO: faltava a unidade "px" */
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+h2.titulo {
+    text-align: center;
+    font-size: 50px;
+    color: #fff;
+    width: 100%;
+}
+
+h2.titulo span {
+    color: #CBAA3F;
+}
+button:hover {
+    box-shadow: 0px 0px 8px #ffc400f6;
+    transform: scale(1.05);
+}
+
+/* estilo do cabeçalho */
+header {
+    padding: 40px 4%;
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #5c5c5c;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s; /* CORREÇÃO: 1.5s era muito lento para hover */
+    font-size: 19px;
+}
+
+header a:hover {
+    color: #fff;
+    transform: scale(1.05);
+    font-weight: 600;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px; /* CORREÇÃO: "0%" não faz sentido para espaçamento horizontal */
+}
+
+header .btn-contato button {
+    padding: 10px 40px; /* CORREÇÃO: "10%" causava um botão desproporcional */
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #CBAA3F;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* estilo do topo do site */
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-do-site h1 {
+    color: #fff;
+    font-size: 41px;
+    line-height: 40px;
+}
+
+.topo-do-site h1 span {
+    color: #CBAA3F;
+    font-size: 60px;
+}
+
+.topo-do-site .txt-topo-site p {
+    margin: 40px 0;
+    color: #fff;
+    font-weight: 400;
+}
+
+.topo-do-site .btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #CBAA3F;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.topo-do-site .btn-contato button:hover {
+    box-shadow: 0px 0px 8px #ffc400f6;
+}
+
+/* estilo das especialidades */
+/* CORREÇÃO: o seletor estava "section.especilidades" (errado) — no HTML a classe é "especialidades" */
+section.especialidades {
+    padding: 40px 4%;
+}
+
+.especialidades .flex {
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.especialidades .especialidades-box {
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #CBAA3F;
+    transition: 0.3s; /* CORREÇÃO: 2s era muito lento para hover */
+    flex: 1 1 250px;
+    max-width: 350px;
+}
+
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 8px #CBAA3F;
+}
+
+.especialidades .especialidades-box i {
+    font-size: 70px;
+    color: #CBAA3F;
+}
+
+.especialidades .especialidades-box h3 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+/* estilo da seção sobre */
+/* ADICIONADO: seção sobre não tinha nenhum estilo */
+section.sobre {
+    padding: 60px 4%;
+}
+
+section.sobre .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.sobre .img-sobre img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 20px;
+    border: 2px solid #CBAA3F;
+}
+
+.sobre .txt-sobre {
+    max-width: 550px;
+}
+
+.sobre .txt-sobre h2 {
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.sobre .txt-sobre h2 span {
+    color: #CBAA3F;
+}
+
+.sobre .txt-sobre p {
+    color: #5c5c5c;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+.sobre .txt-sobre .btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #CBAA3F;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 0% 5px;
+    transition: .2s;
+}
+
+/* estilo do portifólio */
+section.portifolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #CBAA3F;
+}
+
+section.portifolio .flex {
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.img-port {
+    width: 360px;
+    height: 460px;
+    background-color: #CBAA3F;
+    background-size: cover;
+    background-position: 100% 0;
+    transition: 5s;
+    position: relative;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+.overplay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0000008d;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.overplay:hover {
+    opacity: 1;
+}
